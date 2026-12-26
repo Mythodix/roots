@@ -1,0 +1,39 @@
+/* ROOTS · iNvidious v0.9.0. All assets resolve relative to this page. */
+@font-face {
+  font-family: UI;
+  font-weight: 400;
+  src: url("assets/fonts/GoogleSansFlex-Regular.ttf");
+  font-display: swap;
+}
+@font-face {
+  font-family: UI;
+  font-weight: 500;
+  src: url("assets/fonts/GoogleSansFlex-Medium.ttf");
+  font-display: swap;
+}
+@font-face {
+  font-family: Mono;
+  src: url("assets/fonts/GoogleSansCode-Regular.ttf");
+  font-display: swap;
+}
+@font-face {
+  font-family: Symbols;
+  src: url("assets/fonts/symbols.woff2");
+  font-display: block;
+}
+
+:root {
+  /* Express the kit type scale in rem so larger default font sizes work. */
+  --display: 1.75rem;
+  --displayLineHeight: 2.125rem;
+  --title: 1.3125rem;
+  --titleLineHeight: 1.6875rem;
+  --body: .875rem;
+  --bodyLineHeight: 1.25rem;
+  --button: .8125rem;
+  --buttonLineHeight: 1.125rem;
+  --secondary: .75rem;
+  --secondaryLineHeight: 1.0625rem;
+  --technical: .8125rem;
+  --technicalLineHeight: 1.125rem;
+}

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 352" fill="none" stroke="#EBC56D" stroke-width="0.85">
+  <defs><path id="contour" d="M-90 20 C70 40 -65 254 133 300 S402 225 512 315 S706 520 900 383 S1026 159 1200 204"/></defs>
+  <g opacity=".16">
+    <use href="#contour" transform="translate(0 0) rotate(0 170 315)"/>
+    <use href="#contour" transform="translate(-4 6) rotate(-0.47 170 315)"/>
+    <use href="#contour" transform="translate(-8 12) rotate(-0.94 170 315)"/>
+    <use href="#contour" transform="translate(-12 18) rotate(-1.41 170 315)"/>
+    <use href="#contour" transform="translate(-16 24) rotate(-1.88 170 315)"/>
+    <use href="#contour" transform="translate(-20 30) rotate(-2.3499999999999996 170 315)"/>
+    <use href="#contour" transform="translate(-24 36) rotate(-2.82 170 315)"/>
+    <use href="#contour" transform="translate(-28 42) rotate(-3.29 170 315)"/>
+    <use href="#contour" transform="translate(-32 48) rotate(-3.76 170 315)"/>
+    <use href="#contour" transform="translate(-36 54) rotate(-4.2299999999999995 170 315)"/>
+    <use href="#contour" transform="translate(-40 60) rotate(-4.699999999999999 170 315)"/>
+    <use href="#contour" transform="translate(-44 66) rotate(-5.17 170 315)"/>
+    <use href="#contour" transform="translate(-48 72) rotate(-5.64 170 315)"/>
+    <use href="#contour" transform="translate(-52 78) rotate(-6.109999999999999 170 315)"/>
+    <use href="#contour" transform="translate(-56 84) rotate(-6.58 170 315)"/>
+    <use href="#contour" transform="translate(-60 90) rotate(-7.05 170 315)"/>
+    <use href="#contour" transform="translate(-64 96) rotate(-7.52 170 315)"/>
+  </g>
+</svg>

@@ -1,124 +1,17 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="slate" data-tone="day">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#0d0817">
+<meta name="theme-color" content="#FAFBFD">
 <title>ROOTS: Ratios Of Organic Top-dress &amp; Starter</title>
 <meta name="description" content="ROOTS: Ratios Of Organic Top-dress &amp; Starter. Base soil, Dr. Earth starter and a guano + langbeinite top-dress for one autoflower in a 5-gallon grow bag.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314092b'/%3E%3Cpath d='M32 10c10 10 12 24 0 38C20 34 22 20 32 10z' fill='%23c4b5fd'/%3E%3Cpath d='M32 18v38' stroke='%2314092b' stroke-width='3'/%3E%3C/svg%3E">
-<style>
-:root{
-  --bg:#0d0817;--bg2:#140b26;--card:#1a1033;--card2:#231648;--line:#3a2a6b;
-  --tx:#f3eeff;--mu:#b8a9e3;--vi:#8b5cf6;--la:#c4b5fd;--go:#f5c451;--gr:#6ee7a0;--ro:#fb7185;
-  --r:14px;--gap:14px
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:64px;background:var(--bg)}
-body{margin:0;color:var(--tx);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-text-size-adjust:100%;
-  background:radial-gradient(900px 500px at 50% -120px,#2a1658 0,rgba(42,22,88,0) 70%),var(--bg);min-height:100vh}
-.wrap{max-width:760px;margin:0 auto;padding:0 16px}
-img{display:block;width:100%;height:auto}
-a{color:var(--la)}
-b,strong{font-weight:700}
-
-/* nav */
-nav.top{position:sticky;top:0;z-index:10;background:rgba(13,8,23,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-nav.top .wrap{display:flex;gap:4px;align-items:center;height:48px;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
-nav.top .wrap::-webkit-scrollbar{display:none}
-nav.top a{color:var(--mu);text-decoration:none;font-weight:700;font-size:14px;padding:6px 11px;border-radius:999px}
-nav.top a.brand{color:var(--go);padding-left:0;letter-spacing:.08em}
-nav.top a:hover{background:var(--card2);color:var(--tx)}
-
-/* hero */
-header.hero{padding:30px 0 6px;text-align:center}
-.kicker{color:var(--go);font-weight:800;font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin:0 0 8px}
-h1{font-size:clamp(52px,16vw,76px);line-height:1;margin:0 0 8px;letter-spacing:.06em;color:var(--tx);text-shadow:0 0 28px rgba(139,92,246,.55)}
-.acro{font-size:clamp(15px,4.2vw,19px);margin:0 0 18px;color:var(--mu)}
-.acro b{color:var(--go);font-size:1.15em}
-.cover{border:1px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:0 10px 40px rgba(0,0,0,.5),0 0 0 1px rgba(139,92,246,.18)}
-.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:var(--gap) 0 0}
-.facts div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 4px;text-align:center}
-.facts strong{display:block;font-size:22px;line-height:1.1;color:var(--go)}
-.facts span{font-size:12px;color:var(--mu)}
-.btn{display:flex;justify-content:center;align-items:center;gap:8px;margin:var(--gap) 0 0;background:linear-gradient(135deg,var(--vi),#6d3be0);color:#fff;font-weight:800;text-decoration:none;height:48px;border-radius:12px;box-shadow:0 6px 20px rgba(109,59,224,.4)}
-
-/* section header */
-section{margin:34px 0 0}
-.bar{display:flex;align-items:center;gap:12px;height:48px;margin:0 0 var(--gap);padding:0 14px 0 8px;background:var(--card2);border:1px solid var(--line);border-left:4px solid var(--vi);border-radius:12px}
-.bar .n{flex:0 0 32px;height:32px;border-radius:50%;background:var(--go);color:#1a1033;font-style:normal;font-weight:800;display:grid;place-items:center;font-size:15px}
-.bar h2{flex:1;margin:0;font-size:19px;line-height:1}
-.bar svg{flex:0 0 22px;opacity:.9}
-
-/* generic blocks */
-.stack{display:grid;gap:var(--gap)}.stack>*{min-width:0}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:stretch}
-.grid:not(.tools){grid-auto-rows:minmax(200px,auto)}
-@media (min-width:375px){.grid:not(.tools){grid-auto-rows:minmax(184px,auto)}}
-@media (min-width:390px){.grid:not(.tools){grid-auto-rows:minmax(168px,auto)}}
-@media (min-width:414px){.grid:not(.tools){grid-auto-rows:minmax(152px,auto)}}
-@media (min-width:520px){.grid:not(.tools){grid-auto-rows:minmax(128px,auto)}}
-.item{display:flex;align-items:flex-start;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 8px;height:100%;min-height:0}
-.item .ic{flex:0 0 38px;height:38px;border-radius:10px;background:var(--bg2);display:grid;place-items:center;margin-top:1px}
-.item .tx{flex:1;min-width:0}
-.item b{display:block;font-size:13.5px;line-height:1.2}
-.item span{display:block;color:var(--mu);font-size:11.5px;line-height:1.35;margin-top:3px}
-.grid.tools{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:10px}
-.grid.tools .item{min-height:92px;flex-direction:column;align-items:center;text-align:center;padding:10px 6px;gap:6px}
-.grid.tools .item .ic{margin:0}
-.note{font-size:13.5px;font-style:italic;color:var(--mu);margin:12px 0 0;line-height:1.45}
-.stack>.note{margin-top:0}
-.card{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--gr);border-radius:12px;padding:11px 14px}
-.card.gold{border-left-color:var(--go)}.card.red{border-left-color:var(--ro)}.card.vi{border-left-color:var(--vi)}
-.card h3{margin:0 0 2px;font-size:15px;color:var(--tx)}
-.card p{margin:0;font-size:15px;color:var(--mu)}
-.card p b{color:var(--tx)}
-.tscroll{overflow:hidden;border-radius:12px;border:1px solid var(--line);background:var(--card)}
-table{border-collapse:collapse;width:100%;font-size:15px}
-th{background:var(--card2);color:var(--la);text-align:left;padding:10px 12px;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;border-bottom:2px solid var(--vi)}
-td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:middle}
-tbody tr:last-child td{border-bottom:0}
-tbody tr:nth-child(even) td{background:rgba(139,92,246,.07)}
-td small{display:block;color:var(--mu);font-size:12px}
-td.hl,th.hl{color:var(--go);font-weight:800}
-td.r,th.r{text-align:right}
-@media (max-width:420px){th,td{padding:9px 8px}table{font-size:14px}}
-table.conv td:last-child{text-align:right;font-weight:800;color:var(--go)}
-table.conv th:last-child{text-align:right}
-table.conv tr.scoop td{background:rgba(245,196,81,.12)}
-.panel{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:linear-gradient(160deg,#2c1a5e,#1a1033);border:1px solid var(--vi);border-radius:var(--r);padding:12px 0}
-.panel div{text-align:center;border-left:1px solid var(--line);padding:0 4px}
-.panel div:first-child{border:0}
-.panel strong{display:block;font-size:clamp(26px,8vw,38px);line-height:1.1;color:var(--go)}
-.panel span{font-size:12.5px;color:var(--mu)}
-.panel-h{font-weight:800;font-size:12px;letter-spacing:.12em;color:var(--la);text-align:center;margin:0 0 6px}
-.ratio{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}
-.ratio .h{text-align:center;font-weight:800;font-size:12px;color:var(--la);letter-spacing:.12em;margin-bottom:8px}
-.rbar{display:flex;height:40px;border-radius:8px;overflow:hidden}
-.rbar span{display:grid;place-items:center;color:#fff;font-weight:800;font-size:15px}
-.rlab{display:flex;margin-top:6px}
-.rlab span{text-align:center;font-size:10.5px;font-weight:800;color:var(--mu);letter-spacing:.03em}
-.diagram{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px}
-.diagram svg{width:100%;height:auto;display:block}
-ol.steps{list-style:none;counter-reset:s;margin:0;padding:0}
-ol.steps li{counter-increment:s;display:flex;align-items:center;gap:12px;height:48px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px 12px 6px 8px}
-ol.steps li+li{margin-top:8px}
-ol.steps li span{flex:1}
-ol.steps li:before{content:counter(s);flex:0 0 28px;height:28px;border-radius:50%;background:var(--vi);color:#fff;font-weight:800;font-size:14px;display:grid;place-items:center}
-.media{border-radius:var(--r);overflow:hidden;border:1px solid var(--line);aspect-ratio:16/10}
-.media img{width:100%;height:100%;object-fit:cover}
-.tl{list-style:none;margin:0;padding:0;position:relative}
-.tl:before{content:"";position:absolute;left:16px;top:24px;bottom:24px;width:3px;background:var(--line)}
-.tl li{display:flex;gap:12px;align-items:center;position:relative}
-.tl li+li{margin-top:12px}
-.tl .dot{flex:0 0 34px;height:34px;border-radius:50%;color:#150d26;font-style:normal;font-weight:800;display:grid;place-items:center;border:3px solid var(--bg)}
-.tl .box{flex:1;min-height:84px;height:auto;display:flex;flex-direction:column;justify-content:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 12px;font-size:15px}
-.tl .box b{display:block;color:var(--la);font-size:12.5px;letter-spacing:.07em;margin-bottom:1px}
-.nw{white-space:nowrap}.dosub{color:var(--mu);font-size:14px;text-align:center;margin:0}
-footer{text-align:center;color:var(--mu);font-size:13px;padding:36px 0 56px}
-#totop{position:fixed;right:14px;bottom:14px;width:44px;height:44px;border-radius:50%;background:var(--vi);color:#fff;text-decoration:none;display:grid;place-items:center;font-weight:800;font-size:20px;box-shadow:0 4px 16px rgba(0,0,0,.5)}
-@media (min-width:900px){.wrap{max-width:800px}body{font-size:17px}}
-</style>
+<link rel="icon" type="image/svg+xml" href="assets/roots.svg">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="type.css">
+<link rel="stylesheet" href="icons.css">
+<link rel="stylesheet" href="roots.css">
+<script src="appearance.js" defer></script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -134,7 +27,7 @@ footer{text-align:center;color:var(--mu);font-size:13px;padding:36px 0 56px}
 <p class="kicker">Organic autoflower feeding guide</p>
 <h1>ROOTS</h1>
 <p class="acro"><b>R</b>atios <b>O</b>f <b>O</b>rganic <b>T</b>op-dress &amp; <b>S</b>tarter</p>
-<div class="cover"><img src="assets/cover.jpg" width="900" height="675" alt="Illustration of a flowering plant in a fabric grow bag with soil and a scoop, on a midnight purple background"></div>
+<div class="cover"><img src="assets/cover.png" width="1448" height="1086" alt="Illustration of a flowering plant in a fabric grow bag with soil and a scoop, on a light background"></div>
 <div class="facts"><div><strong>1 bag</strong><span>at a time</span></div><div><strong>5 gal</strong><span>80 cups</span></div><div><strong>70/20/10</strong><span>base soil</span></div></div>
 <a class="btn" href="roots.pdf" download>&#8595; Download the PDF</a>
 </div></header>
@@ -202,7 +95,7 @@ footer{text-align:center;color:var(--mu);font-size:13px;padding:36px 0 56px}
 <li><span>Fill the bag to <b>~2 in below the rim</b>.</span></li>
 <li><span>Water in. Rest <b>1-2 weeks</b>, then plant.</span></li>
 </ol>
-<div class="media"><img src="assets/mix.jpg" width="900" height="675" alt="Illustration of hands mixing amendments into soil in a bucket next to a grow bag"></div>
+<div class="media"><img src="assets/mix.png" width="1448" height="1086" loading="lazy" alt="Illustration of hands mixing amendments into soil in a bucket next to a grow bag"></div>
 <div class="card red"><h3>Burnt or clawed tips early?</h3><p>Veg is ~2.5&times; label. Drop toward <b>6-8 Tbsp</b> next time.</p></div>
 <div class="card gold"><h3>Label rates, per 5 gal</h3><p>Veg: &frac14; cup (4 Tbsp). Bloom: &frac12; cup (8 Tbsp).</p></div>
 </div>
@@ -242,7 +135,7 @@ footer{text-align:center;color:var(--mu);font-size:13px;padding:36px 0 56px}
 <li><span>Spread <b>1.5-2 in</b>, off the stem.</span></li>
 <li><span>Water in gently.</span></li>
 </ol>
-<div class="media"><img src="assets/apply.jpg" width="900" height="506" alt="Illustration of hands spreading compost onto a plant in a grow bag, with a watering can"></div>
+<div class="media"><img src="assets/apply.png" width="1672" height="941" loading="lazy" alt="Illustration of hands spreading compost onto a plant in a grow bag, with a watering can"></div>
 <div class="card gold"><h3>That week</h3><p>Ease off Dr. Earth Bloom. If the week-4 Neptune's feed lands this week, push it back one week.</p></div>
 <div class="card"><h3>Round two</h3><p><b>3-4 weeks later</b>, only if it lands before the <span class="nw">final 2-3 weeks</span>.</p></div>
 <div class="card vi"><h3>Within label rates</h3><p>Guano: 5 Tbsp in 5 gal = 1 Tbsp/gal, the label rate. Langbeinite: 6 tsp = ~1.2 tsp/gal, inside 1-2 tsp/gal.</p></div>
